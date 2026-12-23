@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Service Unavailable</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:#000;color:#a1a1aa;
+    font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    display:flex;align-items:center;justify-content:center;
+    padding:32px 22px;-webkit-font-smoothing:antialiased;
+  }
+  main{width:100%;max-width:520px}
+  .icon{width:44px;height:44px;margin-bottom:22px;color:#f5a524}
+  .code{font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    letter-spacing:.08em;text-transform:uppercase;color:#71717a;margin-bottom:14px}
+  h1{color:#fafafa;font-size:24px;font-weight:600;line-height:1.3;letter-spacing:-.01em;margin-bottom:16px}
+  p{margin-bottom:12px}
+  p strong{color:#e4e4e7;font-weight:500}
+  .status{margin:26px 0;border:1px solid #27272a;border-radius:8px;background:#0a0a0a;
+    font:13px/1.9 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:14px 18px}
+  .row{display:flex;justify-content:space-between;gap:16px}
+  .row span:first-child{color:#71717a}
+  .row span:last-child{color:#d4d4d8;text-align:right}
+  .bad{color:#f87171!important}
+  .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#f87171;margin-right:7px;vertical-align:1px}
+  footer{border-top:1px solid #1f1f23;padding-top:18px;font-size:13px;color:#52525b}
+  @media (min-width:640px){h1{font-size:28px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>
+    <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+  </svg>
+
+  <div class="code">Error 503 · Service Unavailable</div>
+  <h1>This website is temporarily suspended</h1>
+
+  <p>The service plan for this website has an outstanding payment, so the site has been taken offline.</p>
+  <p>To restore the website, please <strong>complete the pending payment or upgrade your service plan</strong>.</p>
+  <p>Once payment is confirmed, the website will be back online with all content exactly as before.</p>
+
+  <div class="status" role="status">
+    <div class="row"><span>Status</span><span class="bad"><i class="dot"></i>SUSPENDED</span></div>
+    <div class="row"><span>Reason</span><span>Payment pending</span></div>
+    <div class="row"><span>Code</span><span>503</span></div>
+  </div>
+
+  <footer>If you are the site owner, please contact your service provider.</footer>
+</main>
+</body>
+</html>
